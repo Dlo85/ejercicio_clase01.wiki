@@ -14,6 +14,6 @@ En el desarrollo de software tradicional, las transformaciones de modelo a model
 Muchas herramientas pueden transformar un PSM a código; no hay nada nuevo en eso. Dado que un PSM es un modelo muy cercano al código, esta transformación no es demasiado compleja. 
 Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemplo de un PIM a PSMs) sean automatizadas.
 
-ORÍGENES DE MDD
+**ORÍGENES DE MDD**
 
 Nuevo paradigma de desarrollo de software, pero con sus principios fundamentales reformulados y asociados a modelos pre-existentes. Basado en la Ingeniería de Software basada en modelos, pero enriquecida por el agregado de Transformación Automáticas entre Modelos. Esta Transformación Automática es definida en el libro “A Discipline of Programming” define al refinamiento como un proceso de desarrollar un diseño o implementación más detallado a partir de una especificación abstracta a través de una secuencia de pasos matemáticamente justificados el cual mantiene la corrección con respecto a la especificación original.
