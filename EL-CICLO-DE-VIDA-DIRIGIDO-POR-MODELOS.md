@@ -1,4 +1,4 @@
-* ## EL CICLO DE VIDA DIRIGIDO POR MODELOS.
+* # EL CICLO DE VIDA DIRIGIDO POR MODELOS.
 
 Se identifican las mismas fases. Una de las mayores diferencias está en el tipo de los artefactos que se crean durante el proceso de desarrollo, es decir, modelos que pueden ser comprendidos por una computadora.
 
@@ -14,11 +14,11 @@ En el desarrollo de software tradicional, las transformaciones de modelo a model
 Muchas herramientas pueden transformar un PSM a código; no hay nada nuevo en eso. Dado que un PSM es un modelo muy cercano al código, esta transformación no es demasiado compleja. 
 Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemplo de un PIM a PSMs) sean automatizadas.
 
-* ## ORÍGENES DE MDD.
+* # ORÍGENES DE MDD.
 
 Nuevo paradigma de desarrollo de software, pero con sus principios fundamentales reformulados y asociados a modelos pre-existentes. Basado en la Ingeniería de Software basada en modelos, pero enriquecida por el agregado de Transformación Automáticas entre Modelos. Esta Transformación Automática es definida en el libro “A Discipline of Programming” define al refinamiento como un *proceso de desarrollar un diseño o implementación más detallado a partir de una especificación abstracta a través de una secuencia de pasos matemáticamente justificados el cual mantiene la corrección con respecto a la especificación original*.
 
-* ## BENEFICIOS DE MDD.
+* # BENEFICIOS DE MDD.
 
 * ### INCREMENTO EN LA PRODUCTIVIDAD:
 MDD reduce los costos de desarrollo de software mediante la generación automática del código y otros artefactos a partir de los modelos, lo cual incrementa la productividad de los desarrolladores. 
