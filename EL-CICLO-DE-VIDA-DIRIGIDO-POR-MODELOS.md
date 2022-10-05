@@ -20,7 +20,7 @@ Nuevo paradigma de desarrollo de software, pero con sus principios fundamentales
 
 * # BENEFICIOS DE MDD.
 
-* #### INCREMENTO EN LA PRODUCTIVIDAD:
+* ### INCREMENTO EN LA PRODUCTIVIDAD:
 MDD reduce los costos de desarrollo de software mediante la generación automática del código y otros artefactos a partir de los modelos, lo cual incrementa la productividad de los desarrolladores. 
 
 * ### ADAPTACIÓN A LOS CAMBIOS TECNOLÓGICOS:
