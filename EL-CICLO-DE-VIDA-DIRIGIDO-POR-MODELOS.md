@@ -37,3 +37,18 @@ La aplicación manual de las prácticas de codificación y diseño es una tarea 
 
 **REUSO.**
 Esta inversión se va amortizando a medida que los modelos y las transformaciones son reusados, el reuso de artefactos ya probados incrementa la confianza en el desarrollo de nuevas funcionalidades y reduce los riesgos ya que los temas técnicos han sido previamente resueltos.
+
+* ### Mejoras en la comunicación con los usuarios:
+Los modelos están enfocados en el dominio del problema obviando detalles poco relevantes en el comportamiento lógico del sistema, ayudando a alinear de mejor manera al software con los objetivos del usuario.
+
+* ### Mejoras en la comunicación con los usuarios::
+Con esta ayuda se ahorrará tiempo en el análisis y desarrollo del software ya que podremos enforcar nuestra miradas a otros aspectos del mismo. Es válido acotar que dicho modelado no solo son útiles para la documentación, sino que estos forman parte del sistema, permitiendo a estos siempre estar conectados.
+
+* ### Captura de la experiencia:
+Cuando el personal experto plasma su conocimiento en estos modelos, permiten al resto del equipo nutrirse de este conocimiento por la fácil comprensión del modelado, sin la necesidad de una explicación adicional.
+
+* ### Los modelos son productos de larga duración:
+Estos modelos al estar enfocados en un alto nivel, no son agentes de cambio cuando se trata de alguna actualización en sus plataformas, a menos que algún proceso del negocio lo requiera.
+
+* ### Posibilidad de demorar las decisiones tecnológicas:
+En este paradigma, durante las primeras etapas del desarrollo, se focaliza más en el modelado de la solución, permitiendo escoger un plataforma tecnológica en etapas más maduras del desarrollo del software una vez que se posea la información necesaria para la elección de la misma.
