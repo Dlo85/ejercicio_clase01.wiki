@@ -1,4 +1,4 @@
-##**EL CICLO DE VIDA DIRIGIDO POR MODELOS**
+**EL CICLO DE VIDA DIRIGIDO POR MODELOS**
 
 Se identifican las mismas fases. Una de las mayores diferencias está en el tipo de los artefactos que se crean durante el proceso de desarrollo, es decir, modelos que pueden ser comprendidos por una computadora.
 
@@ -18,22 +18,22 @@ Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemp
 
 Nuevo paradigma de desarrollo de software, pero con sus principios fundamentales reformulados y asociados a modelos pre-existentes. Basado en la Ingeniería de Software basada en modelos, pero enriquecida por el agregado de Transformación Automáticas entre Modelos. Esta Transformación Automática es definida en el libro “A Discipline of Programming” define al refinamiento como un *proceso de desarrollar un diseño o implementación más detallado a partir de una especificación abstracta a través de una secuencia de pasos matemáticamente justificados el cual mantiene la corrección con respecto a la especificación original*.
 
-**##BENEFICIOS DE MDD.**
+**BENEFICIOS DE MDD.**
 
-**###INCREMENTO EN LA PRODUCTIVIDAD.**
+**INCREMENTO EN LA PRODUCTIVIDAD.**
 MDD reduce los costos de desarrollo de software mediante la generación automática del código y otros artefactos a partir de los modelos, lo cual incrementa la productividad de los desarrolladores. 
 
-**###ADAPTACIÓN A LOS CAMBIOS TECNOLÓGICOS.**
+**ADAPTACIÓN A LOS CAMBIOS TECNOLÓGICOS.**
 la tecnología hace que los componentes de software se vuelvan obsoletos rápidamente. MDD ayuda a solucionar este problema a través de una arquitectura fácil de mantener donde los cambios se implementan rápida y consistentemente,
 habilitando una migración eficiente de los componentes hacia las nuevas tecnologías.
 Dichos cambios se realizan modificando la transformación del PIM al PSM.
 La nueva transformación es reaplicada sobre los modelos originales para producir artefactos de implementación actualizados y además permite que una mala decisión pueda fácilmente ser enmendada.
 
-**###ADAPTACIÓN A LOS CAMBIOS EN LOS REQUISITOS.**
+**ADAPTACIÓN A LOS CAMBIOS EN LOS REQUISITOS.**
 adaptarse a los cambios es un requerimiento clave para los negocios, y los sistemas informáticos deben ser capaces de soportarlos. Cuando usamos un proceso MDD, agregar o modificar una funcionalidad de negocios es una tarea bastante sencilla, ya que el trabajo de automatización ya está hecho. Se agrega una nueva función, sólo necesitamos desarrollar el modelo específico para esa nueva función y puede ser reusada.
 
-**###CONSISTENCIA.**
+**CONSISTENCIA.**
 La aplicación manual de las prácticas de codificación y diseño es una tarea  propensa a errores. A través de la automatización MDD favorece la generación consistente de los artefactos.
 
-**###REUSO.**
+**REUSO.**
 Esta inversión se va amortizando a medida que los modelos y las transformaciones son reusados, el reuso de artefactos ya probados incrementa la confianza en el desarrollo de nuevas funcionalidades y reduce los riesgos ya que los temas técnicos han sido previamente resueltos.
