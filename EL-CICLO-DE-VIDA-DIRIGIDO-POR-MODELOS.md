@@ -1,6 +1,6 @@
 * # EL CICLO DE VIDA DIRIGIDO POR MODELOS.
 
-![Ciclo de Vida por Modelos](https://www.redalyc.org/pdf/496/49630405026.pdf)
+![*Ciclo de Vida por Modelos*](https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_567,h_442/https://inlogiq.com/wp-content/uploads/2021/11/CICLOS-DE-VIDA-DEL-SOFTWARE-Espana.png)
 
 Se identifican las mismas fases. Una de las mayores diferencias está en el tipo de los artefactos que se crean durante el proceso de desarrollo, es decir, modelos que pueden ser comprendidos por una computadora.
 
