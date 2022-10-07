@@ -1,6 +1,6 @@
 * # EL CICLO DE VIDA DIRIGIDO POR MODELOS.
 
-![*Ciclo de Vida por Modelos*](https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_567,h_442/https://inlogiq.com/wp-content/uploads/2021/11/CICLOS-DE-VIDA-DEL-SOFTWARE-Espana.png)
+![*Ciclo de Vida por Modelos*](https://ingenieriadelsoftwareuah2015.files.wordpress.com/2015/03/mda-3.jpg)
 
 Se identifican las mismas fases. Una de las mayores diferencias está en el tipo de los artefactos que se crean durante el proceso de desarrollo, es decir, modelos que pueden ser comprendidos por una computadora.
 
@@ -15,6 +15,8 @@ En el desarrollo de software tradicional, las transformaciones de modelo a model
 
 Muchas herramientas pueden transformar un PSM a código; no hay nada nuevo en eso. Dado que un PSM es un modelo muy cercano al código, esta transformación no es demasiado compleja. 
 Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemplo de un PIM a PSMs) sean automatizadas.
+
+![*Ciclo de Vida por Modelos*](https://ingenieriadelsoftwareuah2015.files.wordpress.com/2015/03/mda-2.jpg)
 
 * # ORÍGENES DE MDD.
 
