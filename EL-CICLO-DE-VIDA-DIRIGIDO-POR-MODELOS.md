@@ -1,4 +1,4 @@
-* # EL CICLO DE VIDA DIRIGIDO POR MODELOS.
+* EL CICLO DE VIDA DIRIGIDO POR MODELOS.
 
 ![*Ciclo de Vida por Modelos*](https://ingenieriadelsoftwareuah2015.files.wordpress.com/2015/03/mda-3.jpg)
 
